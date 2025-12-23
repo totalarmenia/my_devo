@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "sku": "P-1001",
+    "name": "Кружка керамическая",
+    "description": "Удобная керамическая кружка 300 мл. Подходит для горячих напитков.",
+    "price": 450,
+    "category": "Посуда",
+    "image": "https://via.placeholder.com/400x300?text=Кружка"
+  },
+  {
+    "id": "2",
+    "sku": "P-1002",
+    "name": "Футболка хлопок",
+    "description": "Мягкая футболка из 100% хлопка. Доступна в нескольких размерах.",
+    "price": 1200,
+    "category": "Одежда",
+    "image": "https://via.placeholder.com/400x300?text=Футболка"
+  },
+  {
+    "id": "3",
+    "sku": "P-1003",
+    "name": "Блокнот A5",
+    "description": "Блокнот формата A5, 120 страниц в линейку.",
+    "price": 350,
+    "category": "Канцелярия",
+    "image": "https://via.placeholder.com/400x300?text=Блокнот"
+  },
+  {
+    "id": "4",
+    "sku": "P-1004",
+    "name": "Набор столовых приборов",
+    "description": "Набор из 4 вилок и 4 ложек из нержавеющей стали.",
+    "price": 2200,
+    "category": "Посуда",
+    "image": "https://via.placeholder.com/400x300?text=Приборы"
+  },
+  {
+    "id": "5",
+    "sku": "P-1005",
+    "name": "Рюкзак городской",
+    "description": "Лёгкий городской рюкзак 20 л с отделением для ноутбука.",
+    "price": 3500,
+    "category": "Аксессуары",
+    "image": "https://via.placeholder.com/400x300?text=Рюкзак"
+  }
+]
